@@ -1,0 +1,130 @@
+{
+    "nav": {
+        "dashboard": "Dashboard",
+        "chat": "Chat / New Case",
+        "settings": "Settings",
+        "brand": "INALLM Bridge",
+        "brandSub": "Boss Orchestrator"
+    },
+    "dashboard": {
+        "title": "Dashboard",
+        "subtitle": "Active cases and orchestration history.",
+        "newCase": "New Case",
+        "activeCases": "Active Cases",
+        "pendingReview": "Pending Review",
+        "completed": "Completed",
+        "recentCases": "Recent Cases",
+        "noCases": "No cases found. Start a new case to orchestrate."
+    },
+    "status": {
+        "draft": "Draft",
+        "running": "Running",
+        "needs_approval": "Needs Approval",
+        "final": "Final"
+    },
+    "chat": {
+        "title": "Begin Orchestration",
+        "subtitle": "Define the goal and create a new case to orchestrate through the AntiGravity bridge.",
+        "caseTitle": "Case Title",
+        "caseTitlePlaceholder": "e.g. Implement Navigation Header...",
+        "detailedGoal": "Detailed Goal",
+        "goalPlaceholder": "Describe what the builder should do in detail...",
+        "convertToCase": "Convert to Case",
+        "creating": "Creating..."
+    },
+    "caseDetail": {
+        "caseNotFound": "Case not found.",
+        "startCase": "Start Case",
+        "builderPrompt": "Builder Prompt",
+        "copyPrompt": "Copy Prompt",
+        "copied": "Copied!",
+        "pressF8": "Press F8 in IDE",
+        "antiGravityResponse": "AntiGravity Response",
+        "importResponse": "Import Response (F9 to Copy)",
+        "importPlaceholder": "Paste the AntiGravity response here...",
+        "importResult": "Import Result",
+        "orchestratorReview": "Orchestrator Review",
+        "orchestratorJudge": "Orchestrator Judge",
+        "autoEvaluator": "Auto Evaluator",
+        "autoApplied": "Auto-applied",
+        "bossActionRequired": "Boss Action Required",
+        "proceed": "Proceed",
+        "revise": "Revise",
+        "oneMoreRound": "One More Round",
+        "iWillApply": "I Will Apply",
+        "solutionText": "Solution",
+        "executionPrompt": "Final Execution Prompt",
+        "judgeScore": "Score",
+        "loopWarning": "System is looping on the same point. Consider trying a different approach.",
+        "bridgeWarning": "AntiGravity must be open and accessible in VS Code.",
+        "bridgeSuccess": "Sent to AntiGravity",
+        "bridgeFailed": "Send failed — you can copy the prompt manually",
+        "sendToAntiGravity": "Send to AntiGravity",
+        "copyExecutionPrompt": "Copy Prompt",
+        "bridgeAutoSend": "The prompt will be automatically sent to AntiGravity upon confirmation."
+    },
+    "modals": {
+        "confirmProceed": "Confirm Proceed",
+        "confirmProceedDesc": "Are you sure you want to finalize this case? This confirms the AntiGravity output meets your requirements and completes the orchestrator flow.",
+        "confirmProceedWarn": "This action marks the case as Final.",
+        "finalizeCase": "Finalize Case",
+        "requestRevision": "Request Revision",
+        "requestRevisionDesc": "The solution and execution prompt will be regenerated together. Reviewer feedback will be incorporated.",
+        "newTurnWarn": "A new turn will begin.",
+        "oneMoreRoundTitle": "One More Round",
+        "oneMoreRoundDesc": "The output is acceptable but you want to run one more iteration for polish or additional adjustments.",
+        "startNextRound": "Start Next Round",
+        "manualApplication": "Manual Application",
+        "manualApplicationDesc": "You will take over and apply or modify the code manually using your IDE instead of continuing the orchestrator loop.",
+        "takeControl": "Take Control",
+        "dontShowAgain": "Don't show this again",
+        "cancel": "Cancel",
+        "confirm": "Confirm"
+    },
+    "settings": {
+        "title": "System Settings",
+        "subtitle": "Manage orchestrator preferences and behavior.",
+        "autoEvaluator": "Auto Evaluator",
+        "autoEvaluatorDesc": "When enabled, the evaluator will automatically analyze imported responses and can auto-apply decisions if confidence meets threshold.",
+        "enableAutoMode": "Enable Auto Mode",
+        "enableAutoModeDesc": "Automatically apply evaluator decisions when confidence is above threshold.",
+        "confidenceThreshold": "Confidence Threshold",
+        "confidenceThresholdDesc": "Minimum confidence to auto-apply (0–100).",
+        "allowedAutoActions": "Allowed Auto Actions",
+        "allowAutoRevise": "Allow auto REVISE",
+        "allowAutoMoreRound": "Allow auto MORE_ROUND",
+        "allowAutoProceed": "Allow auto PROCEED",
+        "allowAutoProceedSafety": "(disabled by default for safety)",
+        "allowAutoManual": "Allow auto MANUAL",
+        "autoProceedWarning": "Auto PROCEED is disabled. Cases will always require boss confirmation before finalizing.",
+        "confirmationModals": "Confirmation Modals",
+        "confirmationModalsDesc": "Toggle which action warnings are displayed during the orchestration review phase. Unchecked items will execute immediately without confirmation.",
+        "resetAll": "Reset All Preferences",
+        "resetAllDesc": "Restore all confirmation modals to their default state.",
+        "resetDefaults": "Reset Defaults",
+        "saved": "Saved!",
+        "saving": "Saving...",
+        "language": "Language",
+        "languageDesc": "Select interface language.",
+        "languageEN": "English",
+        "languageTR": "Türkçe"
+    },
+    "modalsSettings": {
+        "PROCEED": {
+            "label": "Proceed Modal",
+            "desc": "Shown before finalizing a case."
+        },
+        "REVISE": {
+            "label": "Revise Modal",
+            "desc": "Shown before requesting builder revision."
+        },
+        "MORE_ROUND": {
+            "label": "More Round Modal",
+            "desc": "Shown before starting polish round."
+        },
+        "MANUAL": {
+            "label": "Manual Apply Modal",
+            "desc": "Shown before taking manual control."
+        }
+    }
+}

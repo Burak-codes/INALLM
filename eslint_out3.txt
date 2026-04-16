@@ -1,0 +1,22 @@
+[0m[0m
+[0m[4mC:\Users\burak\.gemini\antigravity\scratch\inallm\src\app\cases\[id]\page.tsx[24m[0m
+[0m   [2m20:11[22m  [33mwarning[39m  'router' is assigned a value but never used         [2m@typescript-eslint/no-unused-vars[22m[0m
+[0m   [2m33:12[22m  [33mwarning[39m  'actionLoading' is assigned a value but never used  [2m@typescript-eslint/no-unused-vars[22m[0m
+[0m  [2m150:11[22m  [33mwarning[39m  'currentTurn' is assigned a value but never used    [2m@typescript-eslint/no-unused-vars[22m[0m
+[0m[0m
+[0m[4mC:\Users\burak\.gemini\antigravity\scratch\inallm\src\app\page.tsx[24m[0m
+[0m  [2m9:53[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4mC:\Users\burak\.gemini\antigravity\scratch\inallm\src\app\settings\page.tsx[24m[0m
+[0m  [2m16:5[22m  [33mwarning[39m  Unused eslint-disable directive (no problems were reported from 'react-hooks/exhaustive-deps')[0m
+[0m  [2m21:5[22m  [33mwarning[39m  Unused eslint-disable directive (no problems were reported from 'react-hooks/exhaustive-deps')[0m
+[0m[0m
+[0m[4mC:\Users\burak\.gemini\antigravity\scratch\inallm\src\components\CustomModal.tsx[24m[0m
+[0m  [2m36:9[22m  [33mwarning[39m  Unused eslint-disable directive (no problems were reported from 'react-hooks/exhaustive-deps')[0m
+[0m[0m
+[0m[4mC:\Users\burak\.gemini\antigravity\scratch\inallm\src\lib\db.ts[24m[0m
+[0m  [2m25:5[22m  [31merror[39m  'cached' is never reassigned. Use 'const' instead  [2mprefer-const[22m[0m
+[0m[0m
+[0m[31m[1m✖ 8 problems (2 errors, 6 warnings)[22m[39m[0m
+[0m[31m[1m[22m[39m[31m[1m  1 error and 3 warnings potentially fixable with the `--fix` option.[22m[39m[0m
+[0m[31m[1m[22m[39m[0m

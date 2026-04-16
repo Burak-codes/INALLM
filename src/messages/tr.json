@@ -1,0 +1,130 @@
+{
+    "nav": {
+        "dashboard": "Gösterge Paneli",
+        "chat": "Sohbet / Yeni Vaka",
+        "settings": "Ayarlar",
+        "brand": "INALLM Bridge",
+        "brandSub": "Patron Orkestratör"
+    },
+    "dashboard": {
+        "title": "Gösterge Paneli",
+        "subtitle": "Aktif vakalar ve orkestrasyon geçmişi.",
+        "newCase": "Yeni Vaka",
+        "activeCases": "Aktif Vakalar",
+        "pendingReview": "İnceleme Bekliyor",
+        "completed": "Tamamlanan",
+        "recentCases": "Son Vakalar",
+        "noCases": "Vaka bulunamadı. Yeni bir vaka oluşturun."
+    },
+    "status": {
+        "draft": "Taslak",
+        "running": "Çalışıyor",
+        "needs_approval": "Onay Bekliyor",
+        "final": "Tamamlandı"
+    },
+    "chat": {
+        "title": "Orkestrasyonu Başlat",
+        "subtitle": "Hedefi belirleyin ve AntiGravity köprüsü üzerinden yönetmek için yeni bir vaka oluşturun.",
+        "caseTitle": "Vaka Başlığı",
+        "caseTitlePlaceholder": "örn. Navigasyon Header Oluştur...",
+        "detailedGoal": "Detaylı Hedef",
+        "goalPlaceholder": "Builder'ın ne yapması gerektiğini detaylı açıklayın...",
+        "convertToCase": "Vakaya Dönüştür",
+        "creating": "Oluşturuluyor..."
+    },
+    "caseDetail": {
+        "caseNotFound": "Vaka bulunamadı.",
+        "startCase": "Vakayı Başlat",
+        "builderPrompt": "Builder Prompt",
+        "copyPrompt": "Prompt Kopyala",
+        "copied": "Kopyalandı!",
+        "pressF8": "IDE'de F8'e basın",
+        "antiGravityResponse": "AntiGravity Yanıtı",
+        "importResponse": "Yanıt İçe Aktar (F9 ile Kopyala)",
+        "importPlaceholder": "AntiGravity yanıtını buraya yapıştırın...",
+        "importResult": "Sonucu İçe Aktar",
+        "orchestratorReview": "Orkestratör İncelemesi",
+        "orchestratorJudge": "Orkestratör Yargısı",
+        "autoEvaluator": "Otomatik Değerlendirici",
+        "autoApplied": "Otomatik uygulandı",
+        "bossActionRequired": "Patron Aksiyonu Gerekiyor",
+        "proceed": "Onayla",
+        "revise": "Revize Et",
+        "oneMoreRound": "Bir Tur Daha",
+        "iWillApply": "Ben Uygulayacağım",
+        "solutionText": "Çözüm Metni",
+        "executionPrompt": "Final Execution Prompt",
+        "judgeScore": "Skor",
+        "loopWarning": "Sistem aynı noktada dönüyor. Farklı bir yaklaşım denemeniz önerilir.",
+        "bridgeWarning": "AntiGravity VS Code'da açık ve erişilebilir olmalıdır.",
+        "bridgeSuccess": "AntiGravity'ye gönderildi",
+        "bridgeFailed": "Gönderim başarısız — promptu kopyalayabilirsiniz",
+        "sendToAntiGravity": "AntiGravity'ye Gönder",
+        "copyExecutionPrompt": "Prompt Kopyala",
+        "bridgeAutoSend": "Onaylandığında prompt otomatik olarak AntiGravity'ye gönderilecek."
+    },
+    "modals": {
+        "confirmProceed": "Onayı Doğrula",
+        "confirmProceedDesc": "Bu vakayı sonlandırmak istediğinizden emin misiniz? Bu, AntiGravity çıktısının gereksinimlerinizi karşıladığını onaylar.",
+        "confirmProceedWarn": "Bu işlem vakayı Tamamlandı olarak işaretler.",
+        "finalizeCase": "Vakayı Sonlandır",
+        "requestRevision": "Revizyon Talep Et",
+        "requestRevisionDesc": "Çözüm ve execution prompt birlikte yeniden oluşturulacak. Reviewer eleştirisi dikkate alınacak.",
+        "newTurnWarn": "Yeni bir tur başlayacak.",
+        "oneMoreRoundTitle": "Bir Tur Daha",
+        "oneMoreRoundDesc": "Çıktı kabul edilebilir ancak ek iyileştirmeler için bir tur daha çalıştırmak istiyorsunuz.",
+        "startNextRound": "Sonraki Turu Başlat",
+        "manualApplication": "Manuel Uygulama",
+        "manualApplicationDesc": "Orkestratör döngüsüne devam etmek yerine kodu IDE'nizde manuel olarak uygulayacaksınız.",
+        "takeControl": "Kontrolü Al",
+        "dontShowAgain": "Bir daha gösterme",
+        "cancel": "İptal",
+        "confirm": "Onayla"
+    },
+    "settings": {
+        "title": "Sistem Ayarları",
+        "subtitle": "Orkestratör tercihlerini ve davranışını yönetin.",
+        "autoEvaluator": "Otomatik Değerlendirici",
+        "autoEvaluatorDesc": "Etkinleştirildiğinde, değerlendirici içe aktarılan yanıtları otomatik analiz eder ve güven eşiği karşılanırsa otomatik karar uygular.",
+        "enableAutoMode": "Otomatik Modu Etkinleştir",
+        "enableAutoModeDesc": "Güven eşiğinin üzerindeyse değerlendirici kararlarını otomatik uygula.",
+        "confidenceThreshold": "Güven Eşiği",
+        "confidenceThresholdDesc": "Otomatik uygulama için minimum güven (0–100).",
+        "allowedAutoActions": "İzin Verilen Otomatik Aksiyonlar",
+        "allowAutoRevise": "Otomatik REVİZE'ye izin ver",
+        "allowAutoMoreRound": "Otomatik BİR TUR DAHA'ya izin ver",
+        "allowAutoProceed": "Otomatik ONAYLA'ya izin ver",
+        "allowAutoProceedSafety": "(güvenlik için varsayılan olarak kapalı)",
+        "allowAutoManual": "Otomatik MANUEL'e izin ver",
+        "autoProceedWarning": "Otomatik ONAY kapalı. Vakalar her zaman sonlandırmadan önce patron onayı gerektirecek.",
+        "confirmationModals": "Onay Pencereleri",
+        "confirmationModalsDesc": "Orkestrasyon inceleme aşamasında hangi uyarı pencerelerinin gösterileceğini seçin. İşaretsiz olanlar onay olmadan doğrudan çalıştırılır.",
+        "resetAll": "Tüm Tercihleri Sıfırla",
+        "resetAllDesc": "Tüm onay pencerelerini varsayılan durumuna geri yükle.",
+        "resetDefaults": "Varsayılanlara Dön",
+        "saved": "Kaydedildi!",
+        "saving": "Kaydediliyor...",
+        "language": "Dil",
+        "languageDesc": "Arayüz dilini seçin.",
+        "languageEN": "English",
+        "languageTR": "Türkçe"
+    },
+    "modalsSettings": {
+        "PROCEED": {
+            "label": "Onay Penceresi",
+            "desc": "Bir vakayı sonlandırmadan önce gösterilir."
+        },
+        "REVISE": {
+            "label": "Revizyon Penceresi",
+            "desc": "Builder revizyonu talep etmeden önce gösterilir."
+        },
+        "MORE_ROUND": {
+            "label": "Ek Tur Penceresi",
+            "desc": "İyileştirme turu başlatmadan önce gösterilir."
+        },
+        "MANUAL": {
+            "label": "Manuel Uygulama Penceresi",
+            "desc": "Manuel kontrol almadan önce gösterilir."
+        }
+    }
+}

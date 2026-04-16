@@ -1,0 +1,96 @@
+[0m[0m
+[0m[4mC:\Users\burak\.gemini\antigravity\scratch\inallm\src\app\api\cases\[id]\action\route.ts[24m[0m
+[0m  [2m77:21[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4mC:\Users\burak\.gemini\antigravity\scratch\inallm\src\app\api\cases\[id]\import\route.ts[24m[0m
+[0m   [2m7:25[22m  [33mwarning[39m  'builderOutput' is defined but never used   [2m@typescript-eslint/no-unused-vars[22m[0m
+[0m  [2m14:24[22m  [33mwarning[39m  'builderOutput' is defined but never used   [2m@typescript-eslint/no-unused-vars[22m[0m
+[0m  [2m14:47[22m  [33mwarning[39m  'reviewerOutput' is defined but never used  [2m@typescript-eslint/no-unused-vars[22m[0m
+[0m  [2m55:21[22m  [31merror[39m    Unexpected any. Specify a different type    [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4mC:\Users\burak\.gemini\antigravity\scratch\inallm\src\app\api\cases\[id]\route.ts[24m[0m
+[0m  [2m33:21[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4mC:\Users\burak\.gemini\antigravity\scratch\inallm\src\app\api\cases\[id]\start\route.ts[24m[0m
+[0m  [2m42:21[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4mC:\Users\burak\.gemini\antigravity\scratch\inallm\src\app\api\cases\route.ts[24m[0m
+[0m  [2m10:21[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m30:21[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4mC:\Users\burak\.gemini\antigravity\scratch\inallm\src\app\cases\[id]\page.tsx[24m[0m
+[0m   [2m20:11[22m  [33mwarning[39m  'router' is assigned a value but never used                                                                   [2m@typescript-eslint/no-unused-vars[22m[0m
+[0m   [2m22:46[22m  [31merror[39m    Unexpected any. Specify a different type                                                                      [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m   [2m23:40[22m  [31merror[39m    Unexpected any. Specify a different type                                                                      [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m   [2m31:12[22m  [33mwarning[39m  'actionLoading' is assigned a value but never used                                                            [2m@typescript-eslint/no-unused-vars[22m[0m
+[0m   [2m52:8[22m   [33mwarning[39m  React Hook useEffect has a missing dependency: 'fetchCase'. Either include it or remove the dependency array  [2mreact-hooks/exhaustive-deps[22m[0m
+[0m  [2m148:11[22m  [33mwarning[39m  'currentTurn' is assigned a value but never used                                                              [2m@typescript-eslint/no-unused-vars[22m[0m
+[0m[0m
+[0m[4mC:\Users\burak\.gemini\antigravity\scratch\inallm\src\app\page.tsx[24m[0m
+[0m  [2m9:38[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4mC:\Users\burak\.gemini\antigravity\scratch\inallm\src\app\settings\page.tsx[24m[0m
+[0m  [2m17:9[22m  [31merror[39m  Error: Cannot access variable before it is declared[0m
+[0m[0m
+[0m`loadPreferences` is accessed before it is declared, which prevents the earlier access from updating when this value changes over time.[0m
+[0m[0m
+[0mC:\Users\burak\.gemini\antigravity\scratch\inallm\src\app\settings\page.tsx:17:9[0m
+[0m  15 |[0m
+[0m  16 |     useEffect(() => {[0m
+[0m> 17 |         loadPreferences();[0m
+[0m     |         ^^^^^^^^^^^^^^^ `loadPreferences` accessed before it is declared[0m
+[0m  18 |     }, []);[0m
+[0m  19 |[0m
+[0m  20 |     const loadPreferences = () => {[0m
+[0m[0m
+[0mC:\Users\burak\.gemini\antigravity\scratch\inallm\src\app\settings\page.tsx:20:5[0m
+[0m  18 |     }, []);[0m
+[0m  19 |[0m
+[0m> 20 |     const loadPreferences = () => {[0m
+[0m     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[0m> 21 |         const prefs: Record<string, boolean> = {};[0m
+[0m     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[0m> 22 |         MODALS.forEach((m) => {[0m
+[0m     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[0m> 23 |             // If 'hidden', the modal won't show[0m
+[0m     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[0m> 24 |             prefs[m.id] = localStorage.getItem(`inallm_modal_${m.id}`) !== "hidden";[0m
+[0m     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[0m> 25 |         });[0m
+[0m     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[0m> 26 |         setPreferences(prefs);[0m
+[0m     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[0m> 27 |     };[0m
+[0m     | ^^^^^^^ `loadPreferences` is declared here[0m
+[0m  28 |[0m
+[0m  29 |     const handleToggle = (id: string, currentlyShowing: boolean) => {[0m
+[0m  30 |         if (currentlyShowing) {  [2mreact-hooks/immutability[22m[0m
+[0m[0m
+[0m[4mC:\Users\burak\.gemini\antigravity\scratch\inallm\src\components\CustomModal.tsx[24m[0m
+[0m  [2m34:13[22m  [31merror[39m  Error: Calling setState synchronously within an effect can trigger cascading renders[0m
+[0m[0m
+[0mEffects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:[0m
+[0m* Update external systems with the latest state from React.[0m
+[0m* Subscribe for updates from some external system, calling setState in a callback function when external state changes.[0m
+[0m[0m
+[0mCalling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).[0m
+[0m[0m
+[0mC:\Users\burak\.gemini\antigravity\scratch\inallm\src\components\CustomModal.tsx:34:13[0m
+[0m  32 |         // Reset state when opened[0m
+[0m  33 |         if (isOpen) {[0m
+[0m> 34 |             setDontShowAgain(false);[0m
+[0m     |             ^^^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect[0m
+[0m  35 |         }[0m
+[0m  36 |     }, [isOpen]);[0m
+[0m  37 |  [2mreact-hooks/set-state-in-effect[22m[0m
+[0m  [2m81:32[22m  [31merror[39m  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       [2mreact/no-unescaped-entities[22m[0m
+[0m[0m
+[0m[4mC:\Users\burak\.gemini\antigravity\scratch\inallm\src\lib\db.ts[24m[0m
+[0m  [2m16:25[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m19:25[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4mC:\Users\burak\.gemini\antigravity\scratch\inallm\src\models\Case.ts[24m[0m
+[0m  [2m6:13[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[31m[1m✖ 22 problems (15 errors, 7 warnings)[22m[39m[0m
+[0m[31m[1m[22m[39m[0m
