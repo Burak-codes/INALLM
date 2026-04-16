@@ -1,79 +1,140 @@
-# INALLM – Multi-LLM Orchestration System
+# INALLM – Multi-Agent AI Orchestration System
 
-INALLM is a multi-agent AI orchestration system designed to improve the quality of AI-generated outputs through structured collaboration between different AI roles.
+INALLM is an experimental system that explores how multiple AI agents can collaborate to produce higher-quality outputs instead of relying on a single response.
 
-## 🚀 Overview
-
-Instead of relying on a single AI response, INALLM introduces a workflow where multiple AI agents (Builder, Reviewer, and Judge) interact with each other to refine and evaluate solutions step-by-step.
-
-The system aims to simulate a collaborative decision-making process, similar to how real teams iterate on ideas.
+Rather than treating AI as a one-shot tool, this project models a structured workflow where different AI roles interact, critique, and refine results iteratively.
 
 ---
 
-## 🧠 How It Works
+## 🚀 Why This Project Exists
 
-The orchestration flow is based on three main roles:
+Most AI systems generate a single response and stop there.
 
-- **Builder** → Generates an initial solution  
-- **Reviewer** → Critiques and improves the solution  
-- **Judge** → Evaluates the quality and assigns a score  
+However, real-world problem solving is iterative:
 
-This loop continues until a predefined confidence threshold is reached.
+* ideas are generated
+* reviewed
+* challenged
+* improved
+
+INALLM brings this concept into AI systems by introducing **role-based collaboration between multiple LLMs**.
 
 ---
 
-## 🔁 Orchestration Flow
+## 🧠 Core Idea
+
+The system is built around three main roles:
+
+* **Builder** → generates an initial solution
+* **Reviewer** → analyzes and critiques the solution
+* **Judge** → evaluates quality and assigns a score
+
+This creates a feedback loop where outputs are continuously improved until they reach a certain quality threshold.
+
+---
+
+## 🔁 Orchestration Logic
+
+The workflow operates as follows:
 
 1. User submits a request
-2. Builder generates a solution
-3. Reviewer analyzes and provides feedback
-4. Judge evaluates the result
-5. If score is sufficient → final output is produced  
-6. If not → system iterates again
+2. Builder generates a response
+3. Reviewer evaluates and suggests improvements
+4. Judge scores the result
+5. If the score is below threshold → loop continues
+6. If the score is sufficient → final output is produced
+
+This transforms AI from a static responder into a **dynamic decision-making system**.
 
 ---
 
-## 🔗 AI Bridge Integration (AntiGravity)
+## 🔗 External Execution (Bridge System)
 
-INALLM includes a bridge system that allows finalized prompts to be transferred into an external execution environment.
+INALLM includes a bridge layer that allows finalized outputs to be sent into an external execution environment.
 
-- Final execution prompts are generated automatically
-- User can approve or revise decisions
-- Approved prompts are sent to an external tool via automation (AHK-based bridge)
+* Generates a final execution-ready prompt
+* Allows user approval before execution
+* Sends prompt via automation (AHK-based system)
+* Supports importing results back into the system
 
-This enables a seamless transition from **AI reasoning → real execution**
+This enables a full cycle:
+**AI reasoning → human approval → real-world execution**
 
 ---
 
 ## 🧱 Architecture
 
-- **Frontend & API**: Next.js (App Router)
-- **Language**: TypeScript
-- **Database**: MongoDB
-- **Styling**: Tailwind CSS
+* **Frontend & API**: Next.js (App Router)
+* **Language**: TypeScript
+* **Database**: MongoDB
+* **Styling**: Tailwind CSS
 
-### Core Modules
+### Key Modules
 
-- `orchestrator/` → Builder / Reviewer / Judge logic
-- `llm/` → LLM provider abstraction (Gemini, Claude)
-- `models/` → Case, Turn, BossDecision
-- `bridge/` → External execution integration
-
----
-
-## ⚙️ Features
-
-- Multi-agent AI orchestration
-- Iterative solution refinement
-- Score-based decision system
-- External execution bridge (AntiGravity)
-- Case-based workflow tracking
-- Modular LLM provider system
+* `orchestrator/` → Builder / Reviewer / Judge workflow
+* `llm/` → LLM abstraction layer (Gemini, Claude)
+* `models/` → Case, Turn, BossDecision
+* `bridge/` → External execution integration
 
 ---
 
-## 🧪 Development Setup
+## ⚙️ Key Features
+
+* Multi-agent AI collaboration
+* Iterative response refinement
+* Score-based decision system
+* External execution bridge (AntiGravity)
+* Case-based workflow tracking
+* Modular LLM provider integration
+
+---
+
+## ⚠️ Design Decisions
+
+### Why TypeScript?
+
+Type safety is critical in a system where multiple agents exchange structured data.
+TypeScript prevents runtime inconsistencies and makes the orchestration logic more reliable.
+
+### Why Multi-Agent?
+
+Single responses are often shallow.
+Iterative critique leads to more refined and consistent outputs.
+
+---
+
+## 🧪 Running the Project
 
 ```bash
 npm install
 npm run dev
+```
+
+---
+
+## 🔐 Environment Variables
+
+Create a `.env.local` file:
+
+```env
+MONGODB_URI=
+GEMINI_API_KEY=
+CLAUDE_API_KEY=
+NEXT_PUBLIC_APP_URL=
+```
+
+---
+
+## 🎯 Future Improvements
+
+* Smarter evaluation metrics (beyond simple scoring)
+* Adaptive role strategies
+* Better loop detection
+* UI improvements for orchestration visibility
+* Expanded provider support
+
+---
+
+## 👤 Author
+
+Burak Can İnal
