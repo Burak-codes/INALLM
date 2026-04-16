@@ -1,81 +1,79 @@
-# INALLM - Boss Orchestrator + AntiGravity UI Bridge
+# INALLM – Multi-LLM Orchestration System
 
-INALLM is a specialized local orchestrator that bridges human direction (Boss) with the AntiGravity LLM via an AutoHotkey-powered UI bridge.
+INALLM is a multi-agent AI orchestration system designed to improve the quality of AI-generated outputs through structured collaboration between different AI roles.
 
-🌐 **Bilingual UI** — Turkish (default) and English. Switch anytime from Settings or the sidebar globe button.
+## 🚀 Overview
 
-## Prerequisites
+Instead of relying on a single AI response, INALLM introduces a workflow where multiple AI agents (Builder, Reviewer, and Judge) interact with each other to refine and evaluate solutions step-by-step.
 
-- Node.js (v18+)
-- MongoDB (Local Compass Installation)
-- AutoHotkey v2 (Windows)
+The system aims to simulate a collaborative decision-making process, similar to how real teams iterate on ideas.
 
-## Setup & First Run Checklist
+---
 
-- [ ] Create `.env.local` at the project root (copy from `.env.example` or add manually):
-  ```
-  MONGODB_URI=mongodb://127.0.0.1:27017/inallm
-  ```
-- [ ] Ensure MongoDB service is running
-- [ ] Run `npm install` and `npm run dev`
-- [ ] Open `/cases/[id]`, use **Copy Prompt**, press **F8**, wait for response, press **F9**, click **Import**
+## 🧠 How It Works
 
-> **Note:** After creating or changing `.env.local`, you **must restart** `npm run dev` for changes to take effect.
+The orchestration flow is based on three main roles:
 
-### Environment Example
+- **Builder** → Generates an initial solution  
+- **Reviewer** → Critiques and improves the solution  
+- **Judge** → Evaluates the quality and assigns a score  
 
-```
-MONGODB_URI=mongodb://127.0.0.1:27017/inallm
-```
+This loop continues until a predefined confidence threshold is reached.
 
-> **Note:** Use `127.0.0.1` instead of `localhost` if DNS resolution issues occur.
+---
 
-## How to use the Bridge
+## 🔁 Orchestration Flow
 
-1. Create a Case in INALLM via `http://localhost:3000/chat`.
-2. Generate the builder prompt.
-3. Press **F8** to send the prompt to AntiGravity (runs in VS Code).
-4. Wait for generation to complete.
-5. Press **F9** to grab the response from AntiGravity.
-6. Paste the response into the INALLM import panel (or use F9 script's auto-paste via Ctrl+Shift+I).
-7. Decide the next action using the action modals.
+1. User submits a request
+2. Builder generates a solution
+3. Reviewer analyzes and provides feedback
+4. Judge evaluates the result
+5. If score is sufficient → final output is produced  
+6. If not → system iterates again
 
-## Auto Evaluator + Auto Mode
+---
 
-INALLM includes a deterministic Auto Evaluator that analyzes imported builder outputs and recommends the next Boss action.
+## 🔗 AI Bridge Integration (AntiGravity)
 
-### How It Works
+INALLM includes a bridge system that allows finalized prompts to be transferred into an external execution environment.
 
-When you import a response via F9, the evaluator automatically:
-- Checks output length, refusal language, TODO/placeholder markers, compile errors, security risks
-- Checks for code blocks, file paths, build success indicators
-- Produces a recommendation: **PROCEED**, **REVISE**, **MORE_ROUND**, or **MANUAL**
-- Assigns a confidence score (0–100%)
+- Final execution prompts are generated automatically
+- User can approve or revise decisions
+- Approved prompts are sent to an external tool via automation (AHK-based bridge)
 
-The evaluator result is displayed in an amber panel on the case details page.
+This enables a seamless transition from **AI reasoning → real execution**
 
-### Auto-Decision Mode
+---
 
-Go to **Settings** and enable **Auto Mode** to let the evaluator automatically apply decisions:
+## 🧱 Architecture
 
-| Setting | Default | Description |
-|---|---|---|
-| Auto Mode Enabled | Off | Master toggle |
-| Confidence Threshold | 85% | Minimum confidence to auto-apply |
-| Allow Auto PROCEED | Off | Safety default: cases always need boss confirmation |
-| Allow Auto REVISE | On | Auto-send revision requests |
-| Allow Auto MORE_ROUND | On | Auto-trigger polish rounds |
-| Allow Auto MANUAL | Off | Requires explicit boss action |
+- **Frontend & API**: Next.js (App Router)
+- **Language**: TypeScript
+- **Database**: MongoDB
+- **Styling**: Tailwind CSS
 
-> **Important:** Auto PROCEED is disabled by default. The evaluator will never auto-finalize a case unless you explicitly enable it in settings.
+### Core Modules
 
-## Troubleshooting Bridge Focus
+- `orchestrator/` → Builder / Reviewer / Judge logic
+- `llm/` → LLM provider abstraction (Gemini, Claude)
+- `models/` → Case, Turn, BossDecision
+- `bridge/` → External execution integration
 
-If F8 or F9 fail to focus the correct inputs (e.g. they paste into the editor instead of AntiGravity):
-1. Open `tools/bridge/inallm_bridge.ahk`.
-2. Press **F10** to enter calibration mode. This shows your mouse coordinates and copies them to the clipboard.
-3. Hover over the AntiGravity Input area, press **F10**, and paste the coordinates into `AG_INPUT_X` and `AG_INPUT_Y` at the top of the script.
-4. Hover over the AntiGravity Output area, press **F10**, and replace `AG_OUTPUT_X` and `AG_OUTPUT_Y`.
-5. Restart the AHK script.
+---
 
-> **Important:** F8 and F9 will refuse to run until coordinates are calibrated. You will see a warning dialog.
+## ⚙️ Features
+
+- Multi-agent AI orchestration
+- Iterative solution refinement
+- Score-based decision system
+- External execution bridge (AntiGravity)
+- Case-based workflow tracking
+- Modular LLM provider system
+
+---
+
+## 🧪 Development Setup
+
+```bash
+npm install
+npm run dev
